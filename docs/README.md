@@ -15,6 +15,7 @@ Readers who want to understand the system before reading code should follow the 
 7. [Test plan](testing/test-plan.md) — test perspectives, grouping, risk, design techniques, and execution strategy.
 8. [Traceability matrix](traceability/matrix.md) — links from requirements and rules to implementation and tests.
 9. [Development environment](development/environment.md) — prerequisites, startup, database initialization, tests, and builds.
+10. [Application source](../src/) — domain rules, application services, persistence, and the operator interface.
 
 ## Document purposes
 

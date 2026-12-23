@@ -21,6 +21,15 @@ The engineering record includes requirements, domain analysis, diagrams, archite
 
 ## Run the application
 
-Environment setup, database initialization, tests, and startup commands are documented in [docs/development/environment.md](docs/development/environment.md).
+```bash
+nix develop
+npm ci
+npm run db:setup
+npm run dev
+```
+
+Then open `http://localhost:3000`. Local demonstration accounts are `operator` / `operator-pass` and `manager` / `manager-pass`.
+
+Full environment setup, database initialization, tests, and startup commands are documented in [docs/development/environment.md](docs/development/environment.md).
 
 A new developer should be able to build, run, and test the project using only that document and the repository contents.
