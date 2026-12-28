@@ -18,7 +18,7 @@ This matrix links requirements and rules to design decisions, implementation, an
 
 | Requirement | Implementation | Verification |
 | --- | --- | --- |
-| FR-ACC-01 | `src/middleware.ts`, `src/app/session.ts` | Manual system check of redirect to `/login`; TP-001 |
+| FR-ACC-01 | `src/proxy.ts`, `src/app/session.ts` | Manual system check of redirect to `/login`; TP-001 |
 | FR-ACC-02, FR-ACC-03 | `assertCanConfirmCharge`, confirmation actions | TP-002 |
 | FR-CUS-01 to FR-CUS-04 | `customerService`, customer pages | TP-003, TP-004 |
 | FR-CUS-05 to FR-CUS-07 | `deactivateCustomer` | TP-006, TP-007 |
