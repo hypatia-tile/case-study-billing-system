@@ -2,7 +2,7 @@
   description = "Billing and Collection Management System development environment";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-24.11";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
   };
 
   outputs = { self, nixpkgs }:
@@ -21,7 +21,7 @@
         default = pkgs.mkShell {
           packages = [
             pkgs.nodejs_22
-            pkgs.python3
+            pkgs.python312
             pkgs.pkg-config
             pkgs.gnumake
             pkgs.gcc
